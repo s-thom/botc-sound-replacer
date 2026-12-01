@@ -11,8 +11,8 @@
   "license": "MPL-2.0",
   "type": "module",
   "devDependencies": {
-    "addons-linter": "^10.15.0",
-    "extension": "^4.1.36",
+    "addons-linter": "^10.16.0",
+    "extension": "^4.3.0",
     "typescript": "^7.0.2"
   },
   "scripts": {
