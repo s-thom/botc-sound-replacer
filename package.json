@@ -11,9 +11,9 @@
   "license": "MPL-2.0",
   "type": "module",
   "devDependencies": {
-    "addons-linter": "^10.15.0",
-    "extension": "^4.1.36",
-    "typescript": "^7.0.2"
+    "addons-linter": "^10.18.0",
+    "extension": "^4.6.0",
+    "typescript": "^7.1.2"
   },
   "scripts": {
     "dev": "extension dev --browser=firefox",
